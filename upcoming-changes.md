@@ -11,6 +11,7 @@ This list contains the noteworthy changes made after the latest KubeVirt release
 
 | Upcoming changes | PR                                                                   | Author                                          |
 |------------------|----------------------------------------------------------------------|-------------------------------------------------|
+| Fix a nil-pointer panic in the VirtualMachinePool validating webhook when `spec.virtualMachineTemplate.spec` is omitted.  | [#19986](https://github.com/kubevirt/kubevirt/pull/19986) | [mohitjoshi-hey](https://github.com/mohitjoshi-hey) |
 | VirtualMachineExport now reports a status when the exporter pod cannot be managed  | [#19330](https://github.com/kubevirt/kubevirt/pull/19330) | [0xFelix](https://github.com/0xFelix) |
 | The VMI controller now waits for the migration cache before starting reconciliation, preventing startup decisions based on an incomplete active migration list.  | [#19416](https://github.com/kubevirt/kubevirt/pull/19416) | [lyarwood](https://github.com/lyarwood) |
 | Virt-launcher now only marks disabled vCPUs as hotpluggable. libvirt therefore includes all enabled vCPUs in the initial -smp set instead of device-adding them after startup. This also prevents a KVM TSC synchronization failure that caused Windows guests on clusters with heterogeneous TSC frequencies to suffer a VM-exit storm with vCPUs near 100% utilization.  | [#19895](https://github.com/kubevirt/kubevirt/pull/19895) | [stu-gott](https://github.com/stu-gott) |
