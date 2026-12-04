@@ -11,6 +11,7 @@ This list contains the noteworthy changes made after the latest KubeVirt release
 
 | Upcoming changes | PR                                                                   | Author                                          |
 |------------------|----------------------------------------------------------------------|-------------------------------------------------|
+| NoReadyVirtOperator no longer fires when no virt-operator pod is running (e.g. when scaled to zero); VirtOperatorDown covers that scenario.  | [#20145](https://github.com/kubevirt/kubevirt/pull/20145) | [sradco](https://github.com/sradco) |
 | Recognize publicly listed GB300 GPU PCI IDs 10de:31a1, 10de:31c2 and 10de:31c3 for GraceIOVirtualization so assigned devices receive Grace-specific guest topology and PCI resource configuration.  | [#20163](https://github.com/kubevirt/kubevirt/pull/20163) | [lyarwood](https://github.com/lyarwood) |
 | Fixed a bug that could allow a live volume migration to complete after cancellation. KubeVirt now checks whether to abort the migration when the VMI first reports that the volume change was cancelled.  | [#19965](https://github.com/kubevirt/kubevirt/pull/19965) | [Hero2633](https://github.com/Hero2633) |
 | Fixed a race in virt-handler where the VM, migration-source and migration-target controllers could process the same VirtualMachineInstance concurrently, which could result in conflicting VMI status updates during and after a migration.  | [#19604](https://github.com/kubevirt/kubevirt/pull/19604) | [fossedihelm](https://github.com/fossedihelm) |
