@@ -11,6 +11,7 @@ This list contains the noteworthy changes made after the latest KubeVirt release
 
 | Upcoming changes | PR                                                                   | Author                                          |
 |------------------|----------------------------------------------------------------------|-------------------------------------------------|
+| Updated virt-template to v0.3.1  | [#20255](https://github.com/kubevirt/kubevirt/pull/20255) | [kubevirt-bot](https://github.com/kubevirt-bot) |
 | Bugfix: Allow cloning VMs that use implicit vmstate  | [#19814](https://github.com/kubevirt/kubevirt/pull/19814) | [alromeros](https://github.com/alromeros) |
 | The VirtualMachineInstance and VirtualMachine status now report when a pod is scheduled but not ready to start its containers (for example a stuck sandbox setup), via the Ready condition with reason PodNotReadyToStartContainers.  | [#19710](https://github.com/kubevirt/kubevirt/pull/19710) | [orelmisan](https://github.com/orelmisan) |
 | Fixed guest console logs stalling when the log rotated before virt-tail registered its directory watch.  | [#20155](https://github.com/kubevirt/kubevirt/pull/20155) | [git-jxj](https://github.com/git-jxj) |
