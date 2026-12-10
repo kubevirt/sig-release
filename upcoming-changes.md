@@ -11,6 +11,12 @@ This list contains the noteworthy changes made after the latest KubeVirt release
 
 | Upcoming changes | PR                                                                   | Author                                          |
 |------------------|----------------------------------------------------------------------|-------------------------------------------------|
+| Support progress reporting for streaming gzip http endpoint  | [#20150](https://github.com/kubevirt/kubevirt/pull/20150) | [akalenyu](https://github.com/akalenyu) |
+| CBT: Pull backups aborted by TTL expiry or a system-critical migration are now marked Failed.  | [#19824](https://github.com/kubevirt/kubevirt/pull/19824) | [Acedus](https://github.com/Acedus) |
+| CBT now skips read-only, CD-ROM, LUN and shareable disks and virtiofs PVCs, which previously broke backups or CBT enablement.  | [#19708](https://github.com/kubevirt/kubevirt/pull/19708) | [Acedus](https://github.com/Acedus) |
+| virt-launcher: cache empty agent data result on ERR_AGENT_COMMAND_FAILED  | [#19632](https://github.com/kubevirt/kubevirt/pull/19632) | [machadovilaca](https://github.com/machadovilaca) |
+| Added kubevirt_node_machine_type_info to report each node's machine types, deprecation status, and latest non-deprecated version in each machine family.  | [#20124](https://github.com/kubevirt/kubevirt/pull/20124) | [dasionov](https://github.com/dasionov) |
+| virtctl credentials add-ssh-key and remove-ssh-key now trim the SSH key, so keys read with --file from a .pub file are matched: remove-ssh-key removes them, and add-ssh-key no longer adds them twice. An empty key is rejected instead of removing all SSH keys, and remove-ssh-key no longer panics without a VM name.  | [#19908](https://github.com/kubevirt/kubevirt/pull/19908) | [antcybersec](https://github.com/antcybersec) |
 | Updated virt-template to v0.3.1  | [#20255](https://github.com/kubevirt/kubevirt/pull/20255) | [kubevirt-bot](https://github.com/kubevirt-bot) |
 | Bugfix: Allow cloning VMs that use implicit vmstate  | [#19814](https://github.com/kubevirt/kubevirt/pull/19814) | [alromeros](https://github.com/alromeros) |
 | The VirtualMachineInstance and VirtualMachine status now report when a pod is scheduled but not ready to start its containers (for example a stuck sandbox setup), via the Ready condition with reason PodNotReadyToStartContainers.  | [#19710](https://github.com/kubevirt/kubevirt/pull/19710) | [orelmisan](https://github.com/orelmisan) |
