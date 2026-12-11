@@ -11,6 +11,8 @@ This list contains the noteworthy changes made after the latest KubeVirt release
 
 | Upcoming changes | PR                                                                   | Author                                          |
 |------------------|----------------------------------------------------------------------|-------------------------------------------------|
+| `virtctl ssh` and `virtctl scp` now accept usernames that contain `@` in the target, e.g. `user@example.com@vmi/testvmi`.  | [#20133](https://github.com/kubevirt/kubevirt/pull/20133) | [prabindersinghh](https://github.com/prabindersinghh) |
+| Report guest command stderr in exec probe failure events.  | [#20071](https://github.com/kubevirt/kubevirt/pull/20071) | [julienstroheker](https://github.com/julienstroheker) |
 | Support progress reporting for streaming gzip http endpoint  | [#20150](https://github.com/kubevirt/kubevirt/pull/20150) | [akalenyu](https://github.com/akalenyu) |
 | CBT: Pull backups aborted by TTL expiry or a system-critical migration are now marked Failed.  | [#19824](https://github.com/kubevirt/kubevirt/pull/19824) | [Acedus](https://github.com/Acedus) |
 | CBT now skips read-only, CD-ROM, LUN and shareable disks and virtiofs PVCs, which previously broke backups or CBT enablement.  | [#19708](https://github.com/kubevirt/kubevirt/pull/19708) | [Acedus](https://github.com/Acedus) |
