@@ -11,6 +11,9 @@ This list contains the noteworthy changes made after the latest KubeVirt release
 
 | Upcoming changes | PR                                                                   | Author                                          |
 |------------------|----------------------------------------------------------------------|-------------------------------------------------|
+| Build KubeVirt with go v1.27.5  | [#19395](https://github.com/kubevirt/kubevirt/pull/19395) | [brianmcarey](https://github.com/brianmcarey) |
+| Fix repeated no-op virt-operator patches to converged Services and APIServices.  | [#20086](https://github.com/kubevirt/kubevirt/pull/20086) | [lyarwood](https://github.com/lyarwood) |
+| Bugfix: Keep backend PVC label on InPlace VM restore  | [#20179](https://github.com/kubevirt/kubevirt/pull/20179) | [alromeros](https://github.com/alromeros) |
 | `virtctl ssh` and `virtctl scp` now accept usernames that contain `@` in the target, e.g. `user@example.com@vmi/testvmi`.  | [#20133](https://github.com/kubevirt/kubevirt/pull/20133) | [prabindersinghh](https://github.com/prabindersinghh) |
 | Report guest command stderr in exec probe failure events.  | [#20071](https://github.com/kubevirt/kubevirt/pull/20071) | [julienstroheker](https://github.com/julienstroheker) |
 | Support progress reporting for streaming gzip http endpoint  | [#20150](https://github.com/kubevirt/kubevirt/pull/20150) | [akalenyu](https://github.com/akalenyu) |
