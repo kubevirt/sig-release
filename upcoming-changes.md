@@ -11,6 +11,7 @@ This list contains the noteworthy changes made after the latest KubeVirt release
 
 | Upcoming changes | PR                                                                   | Author                                          |
 |------------------|----------------------------------------------------------------------|-------------------------------------------------|
+| PasstBinding Feature Gate has been removed as the feature is GA.  | [#20168](https://github.com/kubevirt/kubevirt/pull/20168) | [nirdothan](https://github.com/nirdothan) |
 | Build KubeVirt with go v1.27.5  | [#19395](https://github.com/kubevirt/kubevirt/pull/19395) | [brianmcarey](https://github.com/brianmcarey) |
 | Fix repeated no-op virt-operator patches to converged Services and APIServices.  | [#20086](https://github.com/kubevirt/kubevirt/pull/20086) | [lyarwood](https://github.com/lyarwood) |
 | Bugfix: Keep backend PVC label on InPlace VM restore  | [#20179](https://github.com/kubevirt/kubevirt/pull/20179) | [alromeros](https://github.com/alromeros) |
