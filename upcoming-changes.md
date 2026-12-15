@@ -11,6 +11,9 @@ This list contains the noteworthy changes made after the latest KubeVirt release
 
 | Upcoming changes | PR                                                                   | Author                                          |
 |------------------|----------------------------------------------------------------------|-------------------------------------------------|
+| Fix virt-probe to exit cleanly when the guest agent is unavailable, instead of panicking and adding a goroutine stack trace to Pod probe events.  | [#20092](https://github.com/kubevirt/kubevirt/pull/20092) | [julienstroheker](https://github.com/julienstroheker) |
+| VMs may now combine Multus and DRA resourceClaim networks in the same VMI  | [#20029](https://github.com/kubevirt/kubevirt/pull/20029) | [nirdothan](https://github.com/nirdothan) |
+| virt-exportserver reports fatal errors in the termination message  | [#20280](https://github.com/kubevirt/kubevirt/pull/20280) | [Acedus](https://github.com/Acedus) |
 | PasstBinding Feature Gate has been removed as the feature is GA.  | [#20168](https://github.com/kubevirt/kubevirt/pull/20168) | [nirdothan](https://github.com/nirdothan) |
 | Build KubeVirt with go v1.27.5  | [#19395](https://github.com/kubevirt/kubevirt/pull/19395) | [brianmcarey](https://github.com/brianmcarey) |
 | Fix repeated no-op virt-operator patches to converged Services and APIServices.  | [#20086](https://github.com/kubevirt/kubevirt/pull/20086) | [lyarwood](https://github.com/lyarwood) |
