@@ -11,6 +11,9 @@ This list contains the noteworthy changes made after the latest KubeVirt release
 
 | Upcoming changes | PR                                                                   | Author                                          |
 |------------------|----------------------------------------------------------------------|-------------------------------------------------|
+| The PortRangesSpec feature gate is graduated to Beta and is enabled by default. The portRanges field is now available by default.  | [#19060](https://github.com/kubevirt/kubevirt/pull/19060) | [fra2404](https://github.com/fra2404) |
+| The default admin and edit ClusterRoles now grant access to the virtualmachineinstances/vsock subresource.  | [#20121](https://github.com/kubevirt/kubevirt/pull/20121) | [0xFelix](https://github.com/0xFelix) |
+| Preserve historical stored versions when updating operator-managed CRDs so upgrades can proceed while older storage versions are still recorded.  | [#19870](https://github.com/kubevirt/kubevirt/pull/19870) | [ANAMASGARD](https://github.com/ANAMASGARD) |
 | Reduce virt-api CPU and memory usage during admission schema validation  | [#20387](https://github.com/kubevirt/kubevirt/pull/20387) | [iholder101](https://github.com/iholder101) |
 | Fix virt-probe to exit cleanly when the guest agent is unavailable, instead of panicking and adding a goroutine stack trace to Pod probe events.  | [#20092](https://github.com/kubevirt/kubevirt/pull/20092) | [julienstroheker](https://github.com/julienstroheker) |
 | VMs may now combine Multus and DRA resourceClaim networks in the same VMI  | [#20029](https://github.com/kubevirt/kubevirt/pull/20029) | [nirdothan](https://github.com/nirdothan) |
