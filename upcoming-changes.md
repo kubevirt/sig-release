@@ -11,6 +11,9 @@ This list contains the noteworthy changes made after the latest KubeVirt release
 
 | Upcoming changes | PR                                                                   | Author                                          |
 |------------------|----------------------------------------------------------------------|-------------------------------------------------|
+| Notify server now rejects invalid events.  | [#20099](https://github.com/kubevirt/kubevirt/pull/20099) | [xpivarc](https://github.com/xpivarc) |
+| Fix virtctl ssh and scp ignoring global flags such as --context, --kubeconfig and --as.  | [#20384](https://github.com/kubevirt/kubevirt/pull/20384) | [0xFelix](https://github.com/0xFelix) |
+| Expose raw block I/O latency histogram statistics for VMI disks through the existing domain statistics path.  | [#19073](https://github.com/kubevirt/kubevirt/pull/19073) | [davmarro](https://github.com/davmarro) |
 | The PortRangesSpec feature gate is graduated to Beta and is enabled by default. The portRanges field is now available by default.  | [#19060](https://github.com/kubevirt/kubevirt/pull/19060) | [fra2404](https://github.com/fra2404) |
 | The default admin and edit ClusterRoles now grant access to the virtualmachineinstances/vsock subresource.  | [#20121](https://github.com/kubevirt/kubevirt/pull/20121) | [0xFelix](https://github.com/0xFelix) |
 | Preserve historical stored versions when updating operator-managed CRDs so upgrades can proceed while older storage versions are still recorded.  | [#19870](https://github.com/kubevirt/kubevirt/pull/19870) | [ANAMASGARD](https://github.com/ANAMASGARD) |
