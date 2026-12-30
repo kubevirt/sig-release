@@ -11,6 +11,8 @@ This list contains the noteworthy changes made after the latest KubeVirt release
 
 | Upcoming changes | PR                                                                   | Author                                          |
 |------------------|----------------------------------------------------------------------|-------------------------------------------------|
+| Add kubevirt_virt_handler_domain_list_errors_total metric + unit test  | [#20274](https://github.com/kubevirt/kubevirt/pull/20274) | [Ronilerr](https://github.com/Ronilerr) |
+| BugFix: stale VirtualMachineStateVolume after live migration with persistent TPM or EFI state on a ReadWriteOnce PVC.  | [#20269](https://github.com/kubevirt/kubevirt/pull/20269) | [arnongilboa](https://github.com/arnongilboa) |
 | CI Change Only  | [#20443](https://github.com/kubevirt/kubevirt/pull/20443) | [amd-cmaxwell](https://github.com/amd-cmaxwell) |
 | Enable `readOnlyRootFilesystem` security context flag on non-root compute containers, container-disk, guest-console-log, virtiofs, hotplug-disk, and exporter containers — completing the read-only rollout across virt-launcher, hotplug, and VM export pods  | [#20470](https://github.com/kubevirt/kubevirt/pull/20470) | [ameya-keskar](https://github.com/ameya-keskar) |
 | Fixed CVE-2026-13218: a user able to write inside the virt-launcher container could plant a symlink that made the privileged virt-handler write to and change ownership of an arbitrary host file via the bridge-binding DHCP interface cache.  | [#20113](https://github.com/kubevirt/kubevirt/pull/20113) | [orelmisan](https://github.com/orelmisan) |
