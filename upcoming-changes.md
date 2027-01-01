@@ -11,6 +11,7 @@ This list contains the noteworthy changes made after the latest KubeVirt release
 
 | Upcoming changes | PR                                                                   | Author                                          |
 |------------------|----------------------------------------------------------------------|-------------------------------------------------|
+| Prevent virt-handler from crashing when a libvirt domain interface is missing its alias.  | [#18863](https://github.com/kubevirt/kubevirt/pull/18863) | [cwedgwood](https://github.com/cwedgwood) |
 | Add kubevirt_virt_handler_domain_list_errors_total metric + unit test  | [#20274](https://github.com/kubevirt/kubevirt/pull/20274) | [Ronilerr](https://github.com/Ronilerr) |
 | BugFix: stale VirtualMachineStateVolume after live migration with persistent TPM or EFI state on a ReadWriteOnce PVC.  | [#20269](https://github.com/kubevirt/kubevirt/pull/20269) | [arnongilboa](https://github.com/arnongilboa) |
 | CI Change Only  | [#20443](https://github.com/kubevirt/kubevirt/pull/20443) | [amd-cmaxwell](https://github.com/amd-cmaxwell) |
